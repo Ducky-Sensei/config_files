@@ -1,0 +1,32 @@
+# Launch or focus Postman
+"wmctrl -xa Postman || postman"
+  Shift + Alt + E
+
+# Launch or focus Docker 
+"wmctrl -xa docker-desktop || docker-desktop"
+  Shift + Alt + Y
+
+# Launch or focus Brave
+"wmctrl -xa brave-browser || brave-browser"
+  Shift + Alt + B
+
+# Launch or focus Discord
+"wmctrl -xa com.discordapp.Discord || flatpak run com.discordapp.Discord"
+  Shift + Alt + D
+
+# Launch or focus Ghostty
+"wmctrl -xa wezterm || wezterm"
+  Shift + Alt + I
+
+# Launch or focus Slack
+"wmctrl -xa slack || slack"
+  Shift + Alt + S
+
+# Launch or focus TablePlus
+"wmctrl -xa tableplus || tableplus"
+  Shift + Alt + U
+
+
+# Launch or focus Firefox
+"wmctrl -xa firefox || firefox"
+  Shift + Alt + F
